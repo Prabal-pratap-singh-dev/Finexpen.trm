@@ -1,0 +1,6 @@
+{
+  "name": "Finexpen.trm",
+  "description": "Executive financial operating system with automated AI insights, anomaly scanning, predictive budgeting, transaction ledger, and interactive analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
